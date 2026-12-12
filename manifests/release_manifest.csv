@@ -1,6 +1,6 @@
 relative_path,file_type,bytes,sha256,scientific_role
 .gitignore,txt,309,4563b4f0b3877f9c4c501067e17e89770cbe6c7769d23316a4db425113e2d583,Git exclusions for local outputs and large simulation files
-CITATION.cff,cff,381,b325679fc18210d7575e82611eb255ef1193f0e1ce57b3e28cb2c9bdd3d2ad5b,Citation metadata from manuscript byline
+CITATION.cff,cff,407,1759a4006a80f8d58510cdbab8f136a98d75f0f3fef5d607ce2d4962f3bf2d24,Citation metadata from manuscript byline
 LICENSE-CODE,txt,1091,9250c7d5ca7311004bd73aff13cca073526d9c2d5c9af7f1bec94960af3f1809,MIT License for study-generated code
 LICENSE-DATA,txt,670,aebe4acb7f309c98f8d4cabeba32803e0ffddcf84d15d7a5e989177f86deb46b,CC BY 4.0 notice for study-generated tabular data and documentation
 NOTICE,txt,481,f2555046316d963b62d16fc30b275896246cd7d7e35fe91088fcf818d89f36a9,Third-party attribution and software terms
