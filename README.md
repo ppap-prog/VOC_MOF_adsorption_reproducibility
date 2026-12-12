@@ -100,6 +100,12 @@ Study-generated tabular data and documentation are released under [CC BY 4.0](LI
 
 Third-party structure files retain the terms of their original sources. See [NOTICE](NOTICE) and [third-party sources](docs/THIRD_PARTY_SOURCES.md).
 
+## Archived release
+
+Version 1.0.0 of this reproducibility package is archived on Zenodo. [https://doi.org/10.5281/zenodo.25127345](https://doi.org/10.5281/zenodo.25127345)
+
+[GitHub release v1.0.0](https://github.com/ppap-prog/VOC_MOF_adsorption_reproducibility/releases/tag/v1.0.0)
+
 ## Citation
 
-Please cite the manuscript and the reproducibility deposit once available. [Citation metadata](CITATION.cff) and [paper reference](docs/paper_reference.md)
+Please cite the manuscript and the archived reproducibility package. [Citation metadata](CITATION.cff) and [paper reference](docs/paper_reference.md)
