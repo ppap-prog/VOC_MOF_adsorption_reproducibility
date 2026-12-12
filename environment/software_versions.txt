@@ -1,0 +1,11 @@
+Python 3.10.12
+NumPy 2.2.6
+pandas 2.3.3
+SciPy 1.15.3
+scikit-learn 1.7.2
+SHAP 0.48.0 (tree-path-dependent TreeExplainer).
+Matplotlib 3.10.9 (reproduction plotting environment).
+RASPA 2.0.50
+Zeo++ 0.3 (high-accuracy mode, 1.20 Å and 1.86 Å probes, 100,000 samples).
+VASP 6.4.2
+PACMAN v1.1 and PACMAN-charge 1.4.2, DDEC6-targeted framework charges

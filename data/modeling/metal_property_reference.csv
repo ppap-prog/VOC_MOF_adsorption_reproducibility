@@ -1,0 +1,16 @@
+element,atomic_number,atomic_mass,electronegativity,covalent_radius,source_or_package,unit,notes
+Al,13.0,26.9815386,1.61,1.21,pymatgen 2025.10.7; ASE 3.29.0,atomic_number=dimensionless; atomic_mass=Da; electronegativity=Pauling; covalent_radius=Å,Covalent radii from Cordero et al. DOI:10.1039/B801115J
+Co,27.0,58.933195,1.88,1.26,pymatgen 2025.10.7; ASE 3.29.0,atomic_number=dimensionless; atomic_mass=Da; electronegativity=Pauling; covalent_radius=Å,Covalent radii from Cordero et al. DOI:10.1039/B801115J
+Cr,24.0,51.9961,1.66,1.39,pymatgen 2025.10.7; ASE 3.29.0,atomic_number=dimensionless; atomic_mass=Da; electronegativity=Pauling; covalent_radius=Å,Covalent radii from Cordero et al. DOI:10.1039/B801115J
+Cu,29.0,63.546,1.9,1.32,pymatgen 2025.10.7; ASE 3.29.0,atomic_number=dimensionless; atomic_mass=Da; electronegativity=Pauling; covalent_radius=Å,Covalent radii from Cordero et al. DOI:10.1039/B801115J
+Fe,26.0,55.845,1.83,1.32,pymatgen 2025.10.7; ASE 3.29.0,atomic_number=dimensionless; atomic_mass=Da; electronegativity=Pauling; covalent_radius=Å,Covalent radii from Cordero et al. DOI:10.1039/B801115J
+Ga,31.0,69.723,1.81,1.22,pymatgen 2025.10.7; ASE 3.29.0,atomic_number=dimensionless; atomic_mass=Da; electronegativity=Pauling; covalent_radius=Å,Covalent radii from Cordero et al. DOI:10.1039/B801115J
+In,49.0,114.818,1.78,1.42,pymatgen 2025.10.7; ASE 3.29.0,atomic_number=dimensionless; atomic_mass=Da; electronegativity=Pauling; covalent_radius=Å,Covalent radii from Cordero et al. DOI:10.1039/B801115J
+Mg,12.0,24.305,1.31,1.41,pymatgen 2025.10.7; ASE 3.29.0,atomic_number=dimensionless; atomic_mass=Da; electronegativity=Pauling; covalent_radius=Å,Covalent radii from Cordero et al. DOI:10.1039/B801115J
+Mn,25.0,54.938045,1.55,1.39,pymatgen 2025.10.7; ASE 3.29.0,atomic_number=dimensionless; atomic_mass=Da; electronegativity=Pauling; covalent_radius=Å,Covalent radii from Cordero et al. DOI:10.1039/B801115J
+Ni,28.0,58.6934,1.91,1.24,pymatgen 2025.10.7; ASE 3.29.0,atomic_number=dimensionless; atomic_mass=Da; electronegativity=Pauling; covalent_radius=Å,Covalent radii from Cordero et al. DOI:10.1039/B801115J
+Sc,21.0,44.955912,1.36,1.7,pymatgen 2025.10.7; ASE 3.29.0,atomic_number=dimensionless; atomic_mass=Da; electronegativity=Pauling; covalent_radius=Å,Covalent radii from Cordero et al. DOI:10.1039/B801115J
+Ti,22.0,47.867,1.54,1.6,pymatgen 2025.10.7; ASE 3.29.0,atomic_number=dimensionless; atomic_mass=Da; electronegativity=Pauling; covalent_radius=Å,Covalent radii from Cordero et al. DOI:10.1039/B801115J
+V,23.0,50.9415,1.63,1.53,pymatgen 2025.10.7; ASE 3.29.0,atomic_number=dimensionless; atomic_mass=Da; electronegativity=Pauling; covalent_radius=Å,Covalent radii from Cordero et al. DOI:10.1039/B801115J
+Zn,30.0,65.409,1.65,1.22,pymatgen 2025.10.7; ASE 3.29.0,atomic_number=dimensionless; atomic_mass=Da; electronegativity=Pauling; covalent_radius=Å,Covalent radii from Cordero et al. DOI:10.1039/B801115J
+Zr,40.0,91.224,1.33,1.75,pymatgen 2025.10.7; ASE 3.29.0,atomic_number=dimensionless; atomic_mass=Da; electronegativity=Pauling; covalent_radius=Å,Covalent radii from Cordero et al. DOI:10.1039/B801115J

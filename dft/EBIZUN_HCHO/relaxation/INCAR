@@ -1,0 +1,30 @@
+SYSTEM = EBIZUN HCHO relaxation
+
+ENCUT  = 520
+PREC   = Accurate
+EDIFF  = 1E-5
+EDIFFG = -0.05
+
+IBRION = 2
+NSW    = 160
+ISIF   = 2
+
+ISMEAR = 0
+SIGMA  = 0.05
+
+ISPIN  = 2
+MAGMOM = 18*1.0 154*0.0 83*0.0 9*0.0 73*0.0
+ISYM   = 0
+
+LREAL  = Auto
+LASPH  = .TRUE.
+ADDGRID = .TRUE.
+
+IVDW   = 12
+
+ALGO   = Normal
+NELM   = 160
+NCORE  = 4
+
+LWAVE  = .FALSE.
+LCHARG = .FALSE.

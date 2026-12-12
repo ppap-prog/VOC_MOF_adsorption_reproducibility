@@ -1,0 +1,2 @@
+HCHO_uptake_mol_kg,HCHO_error_mol_kg,Benzene_uptake_mol_kg,Benzene_error_mol_kg,Toluene_uptake_mol_kg,Toluene_error_mol_kg,aromatic_mean_mol_kg,aromatic_to_HCHO_ratio,diagnostic_point_phenotype
+0.4655195417,0.0333939103,1.1086714607,0.0297699758,1.5921143469,0.0198176711,1.3503929038,2.9008296813246326,mixed

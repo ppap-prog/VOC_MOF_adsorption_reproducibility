@@ -1,0 +1,33 @@
+__pycache__/
+*.py[cod]
+*.so
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+.env
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# Reproduction outputs
+reproduced/
+reproduction_output/
+outputs/
+tmp/
+temp/
+
+# Large simulation files
+POTCAR*
+WAVECAR*
+WAVEDER*
+CHGCAR*
+AECCAR*
+vasprun.xml
+
+# Editor files
+.vscode/
+.idea/
+*~
+*.swp

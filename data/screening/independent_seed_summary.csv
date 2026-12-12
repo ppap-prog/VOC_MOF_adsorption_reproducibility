@@ -1,0 +1,7 @@
+MOF,VOC,original_uptake_mmol_g,original_uptake_error_mmol_g,uptake_mmol_g,repeat_uptake_error_mmol_g,reported_error_envelope_overlap
+YUMYUC,hcho,0.4698006218,0.0234137367,0.4655195417,0.0333939103,True
+DUWRAQ,benzene,2.25943e-05,2.56061e-05,1.12972e-05,2.09073e-05,True
+DUWRAQ,toluene,1.50629e-05,3.04773e-05,7.5314e-06,1.2803e-05,True
+VIXGAM,toluene,0.0,0.0,3.09946e-05,8.6041e-05,True
+YUMYUC,benzene,1.1027478162,0.0319956338,1.1024196051,0.0429571944,True
+YUMYUC,toluene,1.5824038252,0.0318600734,1.5464100073,0.077296892,True

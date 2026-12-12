@@ -1,0 +1,30 @@
+# critical constants: Temperature [T], Pressure [Pa], and Acentric factor [-]
+562.02
+4898000.0
+0.212
+# Number Of Atoms
+6
+# Number Of Groups
+1
+# benzene-group
+rigid
+# number of atoms
+6
+# atomic positions
+0 CHaro     1.397000     0.000000     0.000000
+1 CHaro     0.698500     1.209970     0.000000
+2 CHaro    -0.698500     1.209970     0.000000
+3 CHaro    -1.397000     0.000000     0.000000
+4 CHaro    -0.698500    -1.209970     0.000000
+5 CHaro     0.698500    -1.209970     0.000000
+# Chiral centers Bond  BondDipoles Bend  UrayBradley InvBend  Torsion Imp. Torsion Bond/Bond Stretch/Bend Bend/Bend Stretch/Torsion Bend/Torsion IntraVDW IntraCoulomb
+               0    6            0    0            0       0        0            0         0            0         0               0            0        0            0
+# Bond stretch: atom n1-n2, type, parameters
+0 1 RIGID_BOND
+1 2 RIGID_BOND
+2 3 RIGID_BOND
+3 4 RIGID_BOND
+4 5 RIGID_BOND
+5 0 RIGID_BOND
+# Number of config moves
+0

@@ -1,0 +1,12 @@
+The bundled CoRE MOF 2019 public v2.0.1 CIF files retain their original
+Creative Commons Attribution 4.0 International (CC BY 4.0) terms.
+
+Dataset DOI: 10.5281/zenodo.14184621
+https://doi.org/10.5281/zenodo.14184621
+https://creativecommons.org/licenses/by/4.0/
+
+See structures/STRUCTURE_SOURCES.csv and docs/THIRD_PARTY_SOURCES.md
+for individual structure identifiers and attribution.
+
+Third-party software is not redistributed. VASP PAW potential files
+(POTCAR) are not included.

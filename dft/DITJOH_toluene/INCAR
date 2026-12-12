@@ -1,0 +1,16 @@
+SYSTEM = DITJOH toluene single point
+ENCUT  = 520
+PREC   = Accurate
+EDIFF  = 1E-6
+IBRION = -1
+NSW    = 0
+ISIF   = 2
+ISMEAR = 0
+SIGMA  = 0.05
+LREAL  = Auto
+LASPH  = .TRUE.
+ADDGRID = .TRUE.
+IVDW   = 12
+NELM   = 160
+LWAVE  = .FALSE.
+LCHARG = .TRUE.

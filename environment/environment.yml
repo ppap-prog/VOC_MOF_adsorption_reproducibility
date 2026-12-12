@@ -1,0 +1,19 @@
+name: voc-mof-reproduction
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10.12
+  - pip
+  - pip:
+      - numpy==2.2.6
+      - pandas==2.3.3
+      - scipy==1.15.3
+      - scikit-learn==1.7.2
+      - shap==0.48.0
+      - matplotlib==3.10.9
+      - typing-extensions==4.13.2
+      - numba==0.61.2
+      - llvmlite==0.44.0
+      - slicer==0.0.8
+      - cloudpickle==3.1.1
+      - tqdm==4.67.1

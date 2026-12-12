@@ -1,0 +1,19 @@
+panel,VOC,record_type,feature,feature_group,rank_conservative,rank_display,display_text,group_fraction,mean_abs_shap
+d,hcho,feature_bar,C_fraction,chemistry,1.0,1.0,C atom fraction,,0.24462914442919745
+d,hcho,feature_bar,metal_electronegativity_max,chemistry,2.0,2.0,Max. metal electronegativity,,0.24301404778459096
+d,hcho,feature_bar,metal_covalent_radius_mean,chemistry,4.0,3.0,Mean metal covalent radius,,0.17568461827654244
+d,hcho,feature_bar,PLD_LCD_ratio,geometry,7.0,4.0,PLD/LCD,,0.0860477273137379
+d,hcho,feature_bar,metal_atom_fraction,chemistry,8.0,5.0,Metal atom fraction,,0.085607838143303
+d,hcho,feature_bar,heteroatom_fraction_NOSF,chemistry,9.0,6.0,N/O/S/F atom fraction,,0.07810801389380388
+d,benzene,feature_bar,AV_fraction_1.20,geometry,1.0,1.0,AV fraction (1.20 Å),,0.2862564000006228
+d,benzene,feature_bar,ASA_1.86_m2_g,geometry,2.0,2.0,ASA (1.86 Å),,0.23328832528430823
+d,benzene,feature_bar,ASA_1.20_m2_g,geometry,3.0,3.0,ASA (1.20 Å),,0.18757230805186595
+d,benzene,feature_bar,LCD_A,geometry,4.0,4.0,LCD,,0.1740014394064657
+d,benzene,feature_bar,AV_fraction_1.86,geometry,5.0,5.0,AV fraction (1.86 Å),,0.16491544017763782
+d,benzene,feature_bar,AV_1.20_cm3_g,geometry,6.0,6.0,AV (1.20 Å),,0.15952108972656381
+d,toluene,feature_bar,ASA_1.86_m2_g,geometry,1.0,1.0,ASA (1.86 Å),,0.21670194152872702
+d,toluene,feature_bar,LCD_A,geometry,2.0,2.0,LCD,,0.2128188536403374
+d,toluene,feature_bar,ASA_1.20_m2_g,geometry,3.0,3.0,ASA (1.20 Å),,0.20037747234255485
+d,toluene,feature_bar,AV_fraction_1.20,geometry,4.0,4.0,AV fraction (1.20 Å),,0.1965223755829316
+d,toluene,feature_bar,AV_1.20_cm3_g,geometry,5.0,5.0,AV (1.20 Å),,0.1477481980958928
+d,toluene,feature_bar,AV_fraction_1.86,geometry,6.0,6.0,AV fraction (1.86 Å),,0.14325588456728752

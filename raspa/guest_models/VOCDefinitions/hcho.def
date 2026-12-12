@@ -1,0 +1,25 @@
+# critical constants: Temperature [T], Pressure [Pa], and Acentric factor [-]
+408.0
+6590000.0
+0.282
+# Number Of Atoms
+4
+# Number of groups
+1
+# hcho-group
+rigid
+# number of atoms
+4
+# atomic positions
+0 C_HCHO     0.000000     0.000000     0.000000
+1 O_HCHO     1.203000     0.000000     0.000000
+2 H_HCHO    -0.580178     0.935732     0.000000
+3 H_HCHO    -0.580178    -0.935732     0.000000
+# Chiral centers Bond  BondDipoles Bend  UrayBradley InvBend  Torsion Imp. Torsion Bond/Bond Stretch/Bend Bend/Bend Stretch/Torsion Bend/Torsion IntraVDW IntraCoulomb
+               0    3            0    0            0       0        0            0         0            0         0               0            0        0            0
+# Bond stretch: atom n1-n2, type, parameters
+0 1 RIGID_BOND
+0 2 RIGID_BOND
+0 3 RIGID_BOND
+# Number of config moves
+0

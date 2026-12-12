@@ -1,0 +1,23 @@
+SimulationType                MonteCarlo
+NumberOfCycles                 ${production_cycles}
+NumberOfInitializationCycles   ${initialization_cycles}
+PrintEvery                     ${print_every}
+
+Forcefield                    VOC_MOF_ForceField
+UseChargesFromCIFFile         yes
+
+CutOff                        12.8
+
+Framework 0
+FrameworkName                  ${framework_name}
+UnitCells                      ${supercell}
+ExternalTemperature           298.0
+ExternalPressure              100.0
+
+Component 0 MoleculeName      ${guest}
+MoleculeDefinition            VOCDefinitions
+TranslationProbability        1.0
+RotationProbability           1.0
+ReinsertionProbability        1.0
+SwapProbability               1.0
+CreateNumberOfMolecules       0

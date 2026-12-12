@@ -1,0 +1,10 @@
+panel,VOC,record_type,feature_group,group_fraction,mean_abs_shap,dominant
+c,hcho,stacked_share,geometry,0.20627699137782995,0.4164566026377271,False
+c,hcho,stacked_share,chemistry,0.6918900748811976,1.396870237728098,True
+c,hcho,stacked_share,connectivity,0.1018329337409725,0.20559247708203762,False
+c,benzene,stacked_share,geometry,0.7465302061878342,1.5001515176164009,True
+c,benzene,stacked_share,chemistry,0.22562213515901058,0.453387399010993,False
+c,benzene,stacked_share,connectivity,0.027847658653155187,0.05595983530783359,False
+c,toluene,stacked_share,geometry,0.7652728821130687,1.3506491243557406,True
+c,toluene,stacked_share,chemistry,0.20174738100343806,0.3560689655446295,False
+c,toluene,stacked_share,connectivity,0.03297973688349327,0.05820675707229822,False

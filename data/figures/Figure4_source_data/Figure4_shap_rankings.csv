@@ -1,0 +1,109 @@
+VOC,feature,feature_group,mean_abs_oof_shap_mmol_g,n_MOFs,rank,rank_display,display_text,displayed_in_Figure4d
+benzene,AV_fraction_1.20,geometry,0.2862564000006228,130,1,1.0,AV fraction (1.20 Å),True
+benzene,ASA_1.86_m2_g,geometry,0.23328832528430823,130,2,2.0,ASA (1.86 Å),True
+benzene,ASA_1.20_m2_g,geometry,0.18757230805186595,130,3,3.0,ASA (1.20 Å),True
+benzene,LCD_A,geometry,0.17400143940646573,130,4,4.0,LCD,True
+benzene,AV_fraction_1.86,geometry,0.16491544017763785,130,5,5.0,AV fraction (1.86 Å),True
+benzene,AV_1.20_cm3_g,geometry,0.15952108972656384,130,6,6.0,AV (1.20 Å),True
+benzene,PLD_LCD_ratio,geometry,0.1461356572986805,130,7,,,False
+benzene,AV_1.86_cm3_g,geometry,0.1059734276953251,130,8,,,False
+benzene,metal_covalent_radius_mean,chemistry,0.08112174561967955,130,9,,,False
+benzene,C_fraction,chemistry,0.06182107096662783,130,10,,,False
+benzene,has_metal_Zr,chemistry,0.05455933920716799,130,11,,,False
+benzene,N_fraction,chemistry,0.034555737771035676,130,12,,,False
+benzene,metal_atomic_mass_mean,chemistry,0.0337665910647888,130,13,,,False
+benzene,metal_atomic_number_mean,chemistry,0.0337013829183968,130,14,,,False
+benzene,H_fraction,chemistry,0.028943835568114945,130,15,,,False
+benzene,metal_atom_fraction,chemistry,0.024217855192948716,130,16,,,False
+benzene,has_metal_Cu,chemistry,0.02109532690530726,130,17,,,False
+benzene,Density_g_cm3,geometry,0.020311140557719265,130,18,,,False
+benzene,PLD_A,geometry,0.01673573518036986,130,19,,,False
+benzene,isolated_pocket_flag_1.86,connectivity,0.014010452056922675,130,20,,,False
+benzene,Channels_1.86,connectivity,0.013454334008086342,130,21,,,False
+benzene,heteroatom_fraction_NOSF,chemistry,0.012230872878743379,130,22,,,False
+benzene,O_fraction,chemistry,0.011937649101868677,130,23,,,False
+benzene,isolated_pocket_flag_1.20,connectivity,0.011747077721360043,130,24,,,False
+benzene,S_fraction,chemistry,0.00997530037660188,130,25,,,False
+benzene,metal_electronegativity_max,chemistry,0.009042804362211103,130,26,,,False
+benzene,metal_electronegativity_mean,chemistry,0.007948380134512057,130,27,,,False
+benzene,has_metal_Al,chemistry,0.007886421320834862,130,28,,,False
+benzene,has_metal_Zn,chemistry,0.007497416413184911,130,29,,,False
+benzene,Pockets_1.86,connectivity,0.007033062342087852,130,30,,,False
+benzene,metal_electronegativity_min,chemistry,0.006459532054714799,130,31,,,False
+benzene,F_fraction,chemistry,0.005532772841739541,130,32,,,False
+benzene,NAV_fraction_1.86,geometry,0.005440554236841959,130,33,,,False
+benzene,Pockets_1.20,connectivity,0.005114339831146157,130,34,,,False
+benzene,Channels_1.20,connectivity,0.004600569348230525,130,35,,,False
+benzene,n_metal_elements,chemistry,0.0010933643125142249,130,36,,,False
+hcho,C_fraction,chemistry,0.24462914442919745,140,1,1.0,C atom fraction,True
+hcho,metal_electronegativity_max,chemistry,0.24301404778459096,140,2,2.0,Max. metal electronegativity,True
+hcho,metal_electronegativity_mean,chemistry,0.22012221206229501,140,3,,,False
+hcho,metal_covalent_radius_mean,chemistry,0.1756846182765424,140,4,3.0,Mean metal covalent radius,True
+hcho,metal_electronegativity_min,chemistry,0.13369118232705088,140,5,,,False
+hcho,Channels_1.20,connectivity,0.12520663712017624,140,6,,,False
+hcho,PLD_LCD_ratio,geometry,0.08604772731373792,140,7,4.0,PLD/LCD,True
+hcho,metal_atom_fraction,chemistry,0.085607838143303,140,8,5.0,Metal atom fraction,True
+hcho,heteroatom_fraction_NOSF,chemistry,0.07810801389380387,140,9,6.0,N/O/S/F atom fraction,True
+hcho,O_fraction,chemistry,0.06695736643223472,140,10,,,False
+hcho,PLD_A,geometry,0.059120265943423345,140,11,,,False
+hcho,LCD_A,geometry,0.045221983913513536,140,12,,,False
+hcho,AV_fraction_1.86,geometry,0.0444708894978185,140,13,,,False
+hcho,Channels_1.86,connectivity,0.04048926828598209,140,14,,,False
+hcho,NAV_fraction_1.86,geometry,0.03279395440759495,140,15,,,False
+hcho,ASA_1.20_m2_g,geometry,0.03261722802878933,140,16,,,False
+hcho,N_fraction,chemistry,0.02838356907250458,140,17,,,False
+hcho,AV_1.86_cm3_g,geometry,0.02822868778086532,140,18,,,False
+hcho,metal_atomic_number_mean,chemistry,0.026799406421602716,140,19,,,False
+hcho,Density_g_cm3,geometry,0.025594749790843155,140,20,,,False
+hcho,AV_fraction_1.20,geometry,0.024447858594727045,140,21,,,False
+hcho,H_fraction,chemistry,0.02348144859049618,140,22,,,False
+hcho,metal_atomic_mass_mean,chemistry,0.0216766731065732,140,23,,,False
+hcho,ASA_1.86_m2_g,geometry,0.020092779766985477,140,24,,,False
+hcho,AV_1.20_cm3_g,geometry,0.017820477599428564,140,25,,,False
+hcho,S_fraction,chemistry,0.0173996669468542,140,26,,,False
+hcho,isolated_pocket_flag_1.86,connectivity,0.016011114141805154,140,27,,,False
+hcho,Pockets_1.86,connectivity,0.013073763304544883,140,28,,,False
+hcho,has_metal_Cu,chemistry,0.010459766288367197,140,29,,,False
+hcho,has_metal_Al,chemistry,0.006688478022658035,140,30,,,False
+hcho,isolated_pocket_flag_1.20,connectivity,0.006540632280619582,140,31,,,False
+hcho,F_fraction,chemistry,0.005648353384224328,140,32,,,False
+hcho,has_metal_Zn,chemistry,0.004817018645903962,140,33,,,False
+hcho,Pockets_1.20,connectivity,0.004271061948909571,140,34,,,False
+hcho,has_metal_Zr,chemistry,0.0033004109131584422,140,35,,,False
+hcho,n_metal_elements,chemistry,0.0004010229867365196,140,36,,,False
+toluene,ASA_1.86_m2_g,geometry,0.216701941528727,130,1,1.0,ASA (1.86 Å),True
+toluene,LCD_A,geometry,0.21281885364033742,130,2,2.0,LCD,True
+toluene,ASA_1.20_m2_g,geometry,0.20037747234255485,130,3,3.0,ASA (1.20 Å),True
+toluene,AV_fraction_1.20,geometry,0.1965223755829316,130,4,4.0,AV fraction (1.20 Å),True
+toluene,AV_1.20_cm3_g,geometry,0.14774819809589276,130,5,5.0,AV (1.20 Å),True
+toluene,AV_fraction_1.86,geometry,0.14325588456728752,130,6,6.0,AV fraction (1.86 Å),True
+toluene,PLD_LCD_ratio,geometry,0.10149038238083784,130,7,,,False
+toluene,AV_1.86_cm3_g,geometry,0.09196395887517088,130,8,,,False
+toluene,C_fraction,chemistry,0.08785877321500211,130,9,,,False
+toluene,metal_covalent_radius_mean,chemistry,0.03028998637927574,130,10,,,False
+toluene,metal_atom_fraction,chemistry,0.029843650855752663,130,11,,,False
+toluene,metal_atomic_number_mean,chemistry,0.029355664335601665,130,12,,,False
+toluene,has_metal_Zr,chemistry,0.028566912304016326,130,13,,,False
+toluene,metal_atomic_mass_mean,chemistry,0.028354439490127364,130,14,,,False
+toluene,Density_g_cm3,geometry,0.02524812339765351,130,15,,,False
+toluene,N_fraction,chemistry,0.02416341592785969,130,16,,,False
+toluene,isolated_pocket_flag_1.86,connectivity,0.018360412417652492,130,17,,,False
+toluene,H_fraction,chemistry,0.015020230066415724,130,18,,,False
+toluene,heteroatom_fraction_NOSF,chemistry,0.014601081934913843,130,19,,,False
+toluene,O_fraction,chemistry,0.013988319945478854,130,20,,,False
+toluene,Channels_1.86,connectivity,0.012609827029072911,130,21,,,False
+toluene,has_metal_Cu,chemistry,0.010419108931593401,130,22,,,False
+toluene,PLD_A,geometry,0.010032067993623795,130,23,,,False
+toluene,metal_electronegativity_max,chemistry,0.008568443177084792,130,24,,,False
+toluene,metal_electronegativity_min,chemistry,0.00830712815646364,130,25,,,False
+toluene,metal_electronegativity_mean,chemistry,0.008274156180662618,130,26,,,False
+toluene,isolated_pocket_flag_1.20,connectivity,0.008262716477509412,130,27,,,False
+toluene,Channels_1.20,connectivity,0.007284154649575519,130,28,,,False
+toluene,Pockets_1.86,connectivity,0.006347787148457826,130,29,,,False
+toluene,S_fraction,chemistry,0.005443352459120404,130,30,,,False
+toluene,Pockets_1.20,connectivity,0.005341859350030054,130,31,,,False
+toluene,has_metal_Zn,chemistry,0.005328247114065416,130,32,,,False
+toluene,NAV_fraction_1.86,geometry,0.0044898659507232805,130,33,,,False
+toluene,has_metal_Al,chemistry,0.004481848130078009,130,34,,,False
+toluene,F_fraction,chemistry,0.002020062193323189,130,35,,,False
+toluene,n_metal_elements,chemistry,0.001184144747794109,130,36,,,False
