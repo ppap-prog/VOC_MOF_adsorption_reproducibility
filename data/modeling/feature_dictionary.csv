@@ -1,6 +1,6 @@
 position,feature,group,unit,definition,probe_radius_A,first_feature_set,imputation
-1,PLD_A,geometry,Å,Pore-limiting diameter from the authoritative Zeo++ descriptor source.,,base,
-2,LCD_A,geometry,Å,Largest cavity diameter from the authoritative Zeo++ descriptor source.,,base,
+1,PLD_A,geometry,Å,Pore-limiting diameter from the Zeo++ descriptor table used in this study.,,base,
+2,LCD_A,geometry,Å,Largest cavity diameter from the Zeo++ descriptor table used in this study.,,base,
 3,PLD_LCD_ratio,geometry,dimensionless,PLD_A divided by LCD_A.,,base,
 4,Density_g_cm3,geometry,g cm^-3,Crystal density calculated uniformly from exact-CIF atom counts and cell volume.,,base,
 5,ASA_1.20_m2_g,geometry,m2 g^-1,Accessible surface area using a 1.20 Å probe.,1.2,base,
