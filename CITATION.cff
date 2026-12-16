@@ -11,4 +11,5 @@ authors:
 version: 1.1.0
 type: software
 license: MIT
+doi: "10.5281/zenodo.25272056"
 repository-code: "https://github.com/ppap-prog/VOC_MOF_adsorption_reproducibility"

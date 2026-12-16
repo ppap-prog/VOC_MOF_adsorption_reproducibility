@@ -1,10 +1,10 @@
 relative_path,file_type,bytes,sha256,scientific_role
 .gitignore,txt,309,4563b4f0b3877f9c4c501067e17e89770cbe6c7769d23316a4db425113e2d583,Git exclusions for local outputs and large simulation files
-CITATION.cff,cff,464,bb98100d33224b8d54d4a8b497ca5f4c1e2f2fe0f88ffb062b4e331dde320adb,Citation metadata from manuscript byline
+CITATION.cff,cff,495,9957401c7deac08283fbd054c09046c24faea36163e7a7b6c230eb9703498d0c,Citation metadata from manuscript byline
 LICENSE-CODE,txt,1091,9250c7d5ca7311004bd73aff13cca073526d9c2d5c9af7f1bec94960af3f1809,MIT License for study-generated code
 LICENSE-DATA,txt,670,aebe4acb7f309c98f8d4cabeba32803e0ffddcf84d15d7a5e989177f86deb46b,CC BY 4.0 notice for study-generated tabular data and documentation
 NOTICE,txt,481,f2555046316d963b62d16fc30b275896246cd7d7e35fe91088fcf818d89f36a9,Third-party attribution and software terms
-README.md,md,8748,b7f88aeb90b1596bcc6eb15fcab43707968e19afdaf6655e6df429637736ff2f,Release guide
+README.md,md,8781,89cf0eb744190fa6759756d0f72d794ee7486d1e5c4f2b4b12479b1e10706387,Release guide
 data/figures/Figure2_source_data.csv,csv,3619,621742095ca42d96efed79500d57ed3c572eee93c2329e89ba850bc170a3e301,Figure 2 data and display coordinates
 data/figures/Figure3_source_data.csv,csv,3555,21e78630133076e133084a4a0ceedd6e5adf3992e6fcc5cfaccefec9f0ebb7f2,Figure 3 uptake phenotype and plot data
 data/figures/Figure4/Figure4a_oof_predictions.csv,csv,36815,93a18820c160e7b530bc39eeb01c3b38720ff20525005c333f36843ec7e97cc9,"Figure 4 prediction, ablation and attribution data"

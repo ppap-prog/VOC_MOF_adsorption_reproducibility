@@ -111,4 +111,4 @@ Third-party structure files retain the terms of their original sources. See [NOT
 
 ## Citation
 
-Please cite the manuscript and the version of the reproducibility package used for the analysis. See [CITATION.cff](CITATION.cff).
+Please cite the manuscript and [version 1.1.0 of the reproducibility package on Zenodo](https://doi.org/10.5281/zenodo.25272056). See [CITATION.cff](CITATION.cff).
