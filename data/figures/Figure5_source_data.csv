@@ -1,19 +1,19 @@
 panel,record_type,MOF,VOC,value,unit,E_complex_eV,E_framework_eV,E_guest_eV,plotted,favored_VOC,neutral_valence_electrons,adsorbate_bader_electrons,structure_sha256,configuration
-"a,b",Eads,DITJOH,HCHO,-0.70063204,eV,-1443.07611624,-1420.21377341,-22.16171079,True,,,,,best_sampled
-"a,b",Eads,DITJOH,Benzene,-0.34093551,eV,-1496.87354547,-1420.21377341,-76.31883655,True,,,,,best_sampled
-b,Eads,DITJOH,Toluene,-0.43352063,eV,-1513.65855701,-1420.21377386,-93.01126252,True,,,,,best_sampled
-a,Eads,EBIZUN,HCHO,-0.3906997,eV,-2292.88501591,-2270.33260462,-22.16171159,True,,,,,best_sampled
-a,Eads,EBIZUN,Benzene,-0.58483641,eV,-2347.23627841,-2270.33260462,-76.31883738,True,,,,,best_sampled
+"a,b",Eads,DITJOH,HCHO,-0.70063204,eV,-1443.07611624,-1420.21377341,-22.16171079,True,,,,,lowest_energy_configuration
+"a,b",Eads,DITJOH,Benzene,-0.34093551,eV,-1496.87354547,-1420.21377341,-76.31883655,True,,,,,lowest_energy_configuration
+b,Eads,DITJOH,Toluene,-0.43352063,eV,-1513.65855701,-1420.21377386,-93.01126252,True,,,,,lowest_energy_configuration
+a,Eads,EBIZUN,HCHO,-0.3906997,eV,-2292.88501591,-2270.33260462,-22.16171159,True,,,,,lowest_energy_configuration
+a,Eads,EBIZUN,Benzene,-0.58483641,eV,-2347.23627841,-2270.33260462,-76.31883738,True,,,,,lowest_energy_configuration
 a,abs_Eads_difference,DITJOH,HCHO versus Benzene,0.35969653,eV,,,,True,HCHO,,,,
 a,abs_Eads_difference,EBIZUN,HCHO versus Benzene,0.19413671,eV,,,,True,Benzene,,,,
 c,O_ads-Zr,DITJOH,HCHO,2.460171,Å,,,,True,,,,d57255841fb7ade1dab02fe7fe212fb93b10cfda3f33e9b73bd35f67357a8db3,selected_local
 c,O_ads-framework_O,DITJOH,HCHO,2.726803,Å,,,,False,,,,d57255841fb7ade1dab02fe7fe212fb93b10cfda3f33e9b73bd35f67357a8db3,selected_local
-c,ring_center-Zr,DITJOH,Benzene,7.701524,Å,,,,True,,,,ce7932937ce67fdc0c2eb2d360bf79a48a57959dfc8913b27f6b1ac358480aab,charge_analysis
-c,nearest_ring-C-framework,DITJOH,Benzene,2.919693,Å,,,,False,,,,ce7932937ce67fdc0c2eb2d360bf79a48a57959dfc8913b27f6b1ac358480aab,charge_analysis
+c,ring_center-Zr,DITJOH,Benzene,7.701524,Å,,,,True,,,,ce7932937ce67fdc0c2eb2d360bf79a48a57959dfc8913b27f6b1ac358480aab,bader_analysis_configuration
+c,nearest_ring-C-framework,DITJOH,Benzene,2.919693,Å,,,,False,,,,ce7932937ce67fdc0c2eb2d360bf79a48a57959dfc8913b27f6b1ac358480aab,bader_analysis_configuration
 c,O_ads-Cu,EBIZUN,HCHO,4.13535204,Å,,,,True,,,,be922c0326922f3fa62ca874f8451b55a15a8e12dd032146bbab7461bb64697f,selected_local
 c,O_ads-framework_H,EBIZUN,HCHO,3.20834404,Å,,,,False,,,,be922c0326922f3fa62ca874f8451b55a15a8e12dd032146bbab7461bb64697f,selected_local
 c,nearest_ring-C-framework,EBIZUN,Benzene,3.57906,Å,,,,False,,,,4240619400ed0e9be56bccd8e2ed9bd42429e4d88c0d7aa0337561d00085a64c,selected_local
 c,ring_center-Cu,EBIZUN,Benzene,5.718473,Å,,,,True,,,,4240619400ed0e9be56bccd8e2ed9bd42429e4d88c0d7aa0337561d00085a64c,selected_local
 d,adsorbate_net_Bader_charge,DITJOH,HCHO,0.018089,e,,,,True,,12.0,11.981911,d57255841fb7ade1dab02fe7fe212fb93b10cfda3f33e9b73bd35f67357a8db3,selected_local
-d,adsorbate_net_Bader_charge,DITJOH,Benzene,0.002994,e,,,,True,,30.0,29.997006,ce7932937ce67fdc0c2eb2d360bf79a48a57959dfc8913b27f6b1ac358480aab,charge_analysis
-"c,d",charge_analysis_configuration_Eads,DITJOH,Benzene,-0.33726165,eV,-1496.86987161,-1420.21377341,-76.31883655,False,,,,,charge_analysis
+d,adsorbate_net_Bader_charge,DITJOH,Benzene,0.002994,e,,,,True,,30.0,29.997006,ce7932937ce67fdc0c2eb2d360bf79a48a57959dfc8913b27f6b1ac358480aab,bader_analysis_configuration
+"c,d",bader_analysis_configuration_Eads,DITJOH,Benzene,-0.33726165,eV,-1496.86987161,-1420.21377341,-76.31883655,False,,,,,bader_analysis_configuration

@@ -70,63 +70,6 @@ def landscape(expanded=False):
     return fig
 
 
-def figure4():
-    def read(name):
-        return pd.read_csv(DATA / "Figure4_source_data" / f"Figure4_{name}.csv")
-    predictions = read("predictions")
-    metrics = read("nested_metrics")
-    attributions = read("shap_group_attribution")
-    selected = read("selected_features")
-    fig = plt.figure(figsize=(15, 10), layout="constrained")
-    grid = fig.add_gridspec(3, 6, height_ratios=(1.15, 0.85, 1.2))
-    for i, (guest, heading) in enumerate(GUESTS.items()):
-        ax = fig.add_subplot(grid[0, 2*i:2*i+2])
-        cohort = predictions[predictions.VOC.eq(guest)]
-        held = cohort[cohort.record_type.eq("held_out_point")]
-        guide = cohort[cohort.record_type.eq("equality_guide")].iloc[0]
-        label = cohort[cohort.record_type.eq("metric_annotation")].display_text.iloc[0]
-        ax.plot([guide.x_min, guide.x_max], [guide.y_min, guide.y_max], ls="--", color="gray")
-        ax.scatter(held.x, held.y, s=18, color=GUEST_COLORS[guest], alpha=0.78)
-        ax.text(0.05, 0.95, label.replace(r"\n", "\n"), va="top", transform=ax.transAxes)
-        ax.set(xlabel="GCMC uptake (mmol g⁻¹)", ylabel="OOF uptake (mmol g⁻¹)", title=heading)
-        rank_ax = fig.add_subplot(grid[2, 2*i:2*i+2])
-        feature = selected[selected.VOC.eq(guest)].sort_values("rank_display", ascending=False)
-        rank_ax.barh(feature.display_text, feature.mean_abs_shap,
-                     color=feature.feature_group.map(GROUP_COLORS))
-        rank_ax.set(title=heading, xlabel="Mean |OOF-SHAP| (mmol g⁻¹)")
-        rank_ax.tick_params(axis="y", labelsize=8)
-    ax = fig.add_subplot(grid[1, :3])
-    for guest, sample in metrics.groupby("VOC"):
-        ax.plot(sample.descriptor_level, sample.R2, "o-", label=GUESTS[guest],
-                color=GUEST_COLORS[guest])
-    ax.set_xticks(["A", "B", "C"], ["Base", "+ Metal chemistry", "+ Charge statistics"])
-    ax.set_ylabel("OOF R²")
-    ax.legend(frameon=False, fontsize=8)
-    ax = fig.add_subplot(grid[1, 3:])
-    left = np.zeros(3)
-    for group, color in GROUP_COLORS.items():
-        vals = attributions[attributions.feature_group.eq(group)].set_index("VOC")
-        share = vals.loc[list(GUESTS), "group_fraction"].to_numpy()
-        ax.barh(list(GUESTS.values()), share, left=left, color=color, label=group.capitalize())
-        left += share
-    ax.set_xlabel("Share of mean |OOF-SHAP|")
-    ax.legend(frameon=False, fontsize=8, loc="lower right")
-    return fig
-
-
-def figure5():
-    table = data(5)
-    fig, axes = plt.subplots(1, 3, figsize=(11, 4), layout="constrained")
-    for ax, material in zip(axes, ("DITJOH", "EBIZUN")):
-        rows = table[table.MOF.eq(material) & table.record_type.eq("Eads")]
-        ax.bar(rows.VOC, rows.value, color=rows.VOC.str.lower().map(GUEST_COLORS))
-        ax.set(title=material, ylabel="Adsorption energy (eV)")
-    bader = table[table.record_type.eq("adsorbate_net_Bader_charge")]
-    axes[2].bar(bader.VOC, bader.value, color=bader.VOC.str.lower().map(GUEST_COLORS))
-    axes[2].set(title="DITJOH", ylabel="Net adsorbate Bader charge (e)")
-    return fig
-
-
 def figure6():
     table = data(6)
     fig, axes = plt.subplots(1, 2, figsize=(9, 3), layout="constrained")
@@ -145,7 +88,7 @@ def figure6():
 
 
 def main():
-    plots = {"2": figure2, "3": landscape, "4": figure4, "5": figure5,
+    plots = {"2": figure2, "3": landscape,
              "6": figure6, "S1": lambda: landscape(expanded=True)}
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("figure", choices=plots)

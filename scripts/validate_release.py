@@ -91,18 +91,18 @@ def verify_modelling():
         offset, = set(r["base_value"] for r in values)
         same(Decimal(offset) + sum(Decimal(r["signed_SHAP"]) for r in values),
              predictions[key]["y_pred"], "1e-8")
-    fig4 = "data/figures/Figure4_source_data/"
-    fig4a = by_pair([r for r in read(fig4 + "Figure4_predictions.csv")
+    fig4 = "data/figures/Figure4/"
+    fig4a = by_pair([r for r in read(fig4 + "Figure4a_oof_predictions.csv")
                      if r["record_type"] == "held_out_point"])
     assert fig4a.keys() == predictions.keys()
     for key, row in fig4a.items():
         same(row["x"], predictions[key]["y_true"])
         same(row["y"], predictions[key]["y_pred"])
-    assert len(read(fig4 + "Figure4_nested_metrics.csv")) == 9
-    assert len(read(fig4 + "Figure4_selected_features.csv")) == 18
-    assert len(read(fig4 + "Figure4_shap_rankings.csv")) == 108
+    assert len(read(fig4 + "Figure4b_enrichment_metrics.csv")) == 9
+    assert len(read(fig4 + "Figure4d_top_descriptor_attribution.csv")) == 18
+    assert len(read(fig4 + "Figure4d_descriptor_rankings.csv")) == 108
     groups = {(r["VOC"], r["feature_group"]): r["group_fraction"]
-              for r in read(fig4 + "Figure4_shap_group_attribution.csv")}
+              for r in read(fig4 + "Figure4c_global_shap_group_shares.csv")}
     assert len(groups) == 9
     assert [round(float(groups[key]) * 100, 1) for key in
             [("hcho", "chemistry"), ("benzene", "geometry"), ("toluene", "geometry")]] == [
@@ -152,12 +152,12 @@ def verify_simulation():
     values = {(r["MOF"], r["VOC"].lower(), r["configuration"]): Decimal(r["value"])
               for r in read("dft/summaries/adsorption_energies.csv")}
     expected = {
-        ("DITJOH", "hcho", "best_sampled"): "-0.70063204",
-        ("DITJOH", "benzene", "best_sampled"): "-0.34093551",
-        ("DITJOH", "benzene", "charge_analysis"): "-0.33726165",
-        ("DITJOH", "toluene", "best_sampled"): "-0.43352063",
-        ("EBIZUN", "hcho", "best_sampled"): "-0.39069970",
-        ("EBIZUN", "benzene", "best_sampled"): "-0.58483641",
+        ("DITJOH", "hcho", "lowest_energy_configuration"): "-0.70063204",
+        ("DITJOH", "benzene", "lowest_energy_configuration"): "-0.34093551",
+        ("DITJOH", "benzene", "bader_analysis_configuration"): "-0.33726165",
+        ("DITJOH", "toluene", "lowest_energy_configuration"): "-0.43352063",
+        ("EBIZUN", "hcho", "lowest_energy_configuration"): "-0.39069970",
+        ("EBIZUN", "benzene", "lowest_energy_configuration"): "-0.58483641",
     }
     assert values == {k: Decimal(v) for k, v in expected.items()}
     assert len(read("dft/summaries/key_distances.csv")) == 8

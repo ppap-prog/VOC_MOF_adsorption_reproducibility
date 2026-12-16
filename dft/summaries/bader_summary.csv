@@ -1,3 +1,3 @@
 MOF,VOC,configuration,value,unit,neutral_valence_electrons,adsorbate_bader_electrons,structure_sha256
 DITJOH,HCHO,selected_local,0.018089,e,12.0,11.981911,d57255841fb7ade1dab02fe7fe212fb93b10cfda3f33e9b73bd35f67357a8db3
-DITJOH,Benzene,charge_analysis,0.002994,e,30.0,29.997006,ce7932937ce67fdc0c2eb2d360bf79a48a57959dfc8913b27f6b1ac358480aab
+DITJOH,Benzene,bader_analysis_configuration,0.002994,e,30.0,29.997006,ce7932937ce67fdc0c2eb2d360bf79a48a57959dfc8913b27f6b1ac358480aab

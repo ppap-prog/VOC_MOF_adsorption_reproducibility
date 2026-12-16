@@ -9,3 +9,8 @@ RASPA 2.0.50
 Zeo++ 0.3 (high-accuracy mode, 1.20 Å and 1.86 Å probes, 100,000 samples).
 VASP 6.4.2
 PACMAN v1.1 and PACMAN-charge 1.4.2, DDEC6-targeted framework charges
+Figure rendering on Linux
+librsvg 2.52.5
+Cairo 1.16.0
+Poppler pdftoppm 22.02.0
+Times New Roman via fontconfig and Matplotlib

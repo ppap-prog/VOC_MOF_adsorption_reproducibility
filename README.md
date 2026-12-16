@@ -1,5 +1,7 @@
 # Deciphering VOC adsorption in metal–organic frameworks
 
+Version 1.1.0
+
 ## Overview
 
 This repository contains source data, simulation definitions, machine-learning workflows, and selected DFT inputs supporting the manuscript by Pengyu Zhang, Weijun Deng, and Jing Hu.
@@ -14,7 +16,8 @@ The study compares pure-component formaldehyde (HCHO), benzene, and toluene adso
 | --- | --- |
 | `data/screening/` | Framework roster, simulation matrix, uptake, exclusions, matched phenotypes, Henry/Widom results, and sampling and electrostatic sensitivity |
 | `data/modeling/` | 400-record analysis matrix, 113 conservative family blocks, five-fold assignments, OOF predictions, OOF SHAP, model metrics, and feature definitions |
-| `data/figures/` | Source data for Figures 2–6 and Figure S1 |
+| `data/figures/` | Source data for Figures 2–6 and Figures S1–S2 |
+| `data/modeling/ablation/`, `data/tables/` | Descriptor comparisons, paired intervals and Table S9 |
 | `raspa/` | Guest and force-field definitions and input templates for GCMC, Henry/Widom, and Q3 |
 | `zeopp/` | Pore characterization protocol and descriptors |
 | `structures/` | Exact focused-screening CIFs, selected additional CIFs, and a structure registry |
@@ -25,18 +28,29 @@ The study compares pure-component formaldehyde (HCHO), benzene, and toluene adso
 
 ## Main analysis workflow
 
-1. Characterize framework pore geometry using [Zeo++](zeopp/README.md).
-2. Prepare pure-component screening calculations with the [guest definitions and templates](raspa/README.md).
-3. Obtain infinite-dilution affinity using [Henry/Widom insertion calculations](raspa/README.md#henrywidom).
-4. Assemble the expanded 400-record modeling dataset from the supplied targets and descriptors.
-5. Run guest-specific [family-blocked validation](docs/family_blocking.md).
-6. Compute held-out Tree SHAP values and summarize descriptor-group attribution.
-7. Compare selected local adsorption configurations using the [DFT inputs and energy references](dft/README.md).
-8. Generate data panels using the [figure source tables](docs/figure_source_map.md).
+1. Evaluate pore accessibility with [Zeo++](zeopp/README.md) and screen the 24 frameworks with pure-component GCMC.
+2. Compare Henry coefficients and Widom insertion energies with the finite-pressure results.
+3. Fit guest-specific ExtraTrees models using [five family-blocked folds](docs/family_blocking.md).
+4. Compare grouped descriptor ablations and nested representations on each guest’s full cohort.
+5. Compute held-out Tree SHAP values and group shares.
+6. Estimate paired losses in the matched 128-MOF cohort.
+7. Repeat the matched analysis after the uncertainty screen.
+8. Compare adsorption energies, local contacts and Bader charges using the [DFT inputs](dft/README.md).
+9. Reproduce the figures and Table S9 using the [reproduction guide](docs/reproduction_guide.md).
+
+## Descriptor-group ablation
+
+The two grouped ablations retain geometry + connectivity (17 features) or chemistry + connectivity (25). The nested series uses the base representation (28), base + generalized metal chemistry (36, primary), and base + generalized metal chemistry + charge statistics (49, sensitivity analysis). All use the same family folds.
+
+For each ablated model, ΔR² loss equals the primary 36-feature R² minus the ablated R². A positive loss indicates poorer prediction after removal. The contrast subtracts geometry-removal loss from chemistry-removal loss. The matched analysis includes 128 MOFs in 102 family blocks. The uncertainty screen excludes a framework if any guest has uptake ≥1 mmol g⁻¹ and absolute uncertainty exceeding 10% of uptake, leaving 117 MOFs in 94 blocks. Intervals use 20,000 paired family-block bootstrap resamples per cohort.
+
+```sh
+python scripts/ablation/reproduce_grouped_ablation.py --out reproduced/ablation
+```
 
 ## Reproducing the machine-learning analysis
 
-Use Python 3.10 and install the packages in [python_requirements.txt](environment/python_requirements.txt). Run the validation commands from the repository root. For individual reproduction steps, set `workdir` to a separate output directory.
+Install the [system rendering dependencies](docs/reproduction_guide.md#environment) for the complete check. Use Python 3.10 and install the packages in [python_requirements.txt](environment/python_requirements.txt). Run the validation commands from the repository root. For individual reproduction steps, set `workdir` to a separate output directory.
 
 ```sh
 python -m pip install -r environment/python_requirements.txt
@@ -44,7 +58,7 @@ python scripts/validate_release.py
 python scripts/reproduce_and_check.py
 ```
 
-The reproduction check refits the primary models on the supplied folds and compares all held-out predictions, feature attributions, base values, and group attribution shares against the release. To retain the output tables, run the individual steps:
+The reproduction check trains the primary models on the supplied folds and compares all held-out predictions, feature attributions, base values, and group attribution shares against the release. It also verifies the ablation models, paired intervals, Table S9, Figure S2 and local DFT distances. To retain model output, run the individual steps below.
 
 ```sh
 workdir=$(mktemp -d)
@@ -64,14 +78,9 @@ TreeExplainer calculates tree-path-dependent SHAP values on held-out rows using 
 
 ## Reproducing figures
 
-Use `python scripts/plot_figures.py FIGURE --output PATH` with `2`, `3`, `4`, `5`, `6`, or `S1`. For example:
+See the [figure map](docs/figure_source_map.md) and [commands for all seven plots](docs/reproduction_guide.md#figures-and-table-s9).
 
-```sh
-python scripts/plot_figures.py 4 --output "$workdir/Figure4.pdf"
-python scripts/plot_figures.py S1 --output "$workdir/FigureS1.pdf"
-```
-
-The plotting script draws standalone views of the released source values. Figure 5 local geometries are supplied as structures and contact tables. The plot layouts are designed for reuse outside the manuscript. [Per-panel source map](docs/figure_source_map.md)
+For Figure 4c the script sums absolute OOF-SHAP values for geometry, chemistry and connectivity within each held-out MOF, then divides each group sum by the sample total. Each kernel-density curve is scaled independently to unit peak height. Compare horizontal distributions only. Vertical density heights are not compared between groups. The labeled percentages are overall mean-absolute attribution shares, with 69.2% for HCHO chemistry and 74.7% and 76.5% for benzene and toluene geometry, respectively.
 
 ## Simulation definitions
 
@@ -79,7 +88,7 @@ The plotting script draws standalone views of the released source values. Figure
 
 ## DFT
 
-The [DFT guide](dft/README.md) identifies the inputs and references for the five framework–guest systems. The two DITJOH–benzene structures are supplied separately, with their roles and energies documented. See [adsorption energies](dft/summaries/adsorption_energies.csv), [distances](dft/summaries/key_distances.csv), and [net Bader charges](dft/summaries/bader_summary.csv).
+The [DFT guide](dft/README.md) identifies the inputs and references for the five framework–guest systems. For DITJOH–benzene, the [lowest-energy configuration](dft/DITJOH/benzene/lowest_energy_configuration/) supplies Figure 5a,b (−0.34093551 eV), while the [Bader-analysis configuration](dft/DITJOH/benzene/bader_analysis_configuration/) supplies Figure 5c,d (−0.33726165 eV). The difference is 0.00367386 eV. See [adsorption energies](dft/summaries/adsorption_energies.csv), [distances](dft/summaries/key_distances.csv), and [net Bader charges](dft/summaries/bader_summary.csv).
 
 ## Data availability
 
@@ -100,12 +109,6 @@ Study-generated tabular data and documentation are released under [CC BY 4.0](LI
 
 Third-party structure files retain the terms of their original sources. See [NOTICE](NOTICE) and [third-party sources](docs/THIRD_PARTY_SOURCES.md).
 
-## Archived release
-
-Version 1.0.0 of this reproducibility package is archived on Zenodo. [https://doi.org/10.5281/zenodo.25127345](https://doi.org/10.5281/zenodo.25127345)
-
-[GitHub release v1.0.0](https://github.com/ppap-prog/VOC_MOF_adsorption_reproducibility/releases/tag/v1.0.0)
-
 ## Citation
 
-Please cite the manuscript and the archived reproducibility package. [Citation metadata](CITATION.cff) and [paper reference](docs/paper_reference.md)
+Please cite the manuscript and the version of the reproducibility package used for the analysis. See [CITATION.cff](CITATION.cff).
